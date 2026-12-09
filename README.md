@@ -21,6 +21,7 @@ Built with:
 HTML, CSS, JavaScript (fetch, async/await), OpenWeatherMap API and Font Awesome.
 
 Project structure:
+
 realtime-weather-app/
 ├── index.html    # page structure
 ├── style.css     # design
@@ -28,11 +29,13 @@ realtime-weather-app/
 └── README.md
 
 What I learned:
+
 Getting data from an API with fetch and async/await,
 Reading JSON data and showing it on the page,
 Handling errors with try and catch.
 
 Future improvements:
+
 °C / °F switch,
 "Use my location" button,
 Weather background that changes with the weather.
