@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lan="eng">
+    <head>
+        <meta page="HTML,CSS,JS">
+        <meta charset="UTF-8">
+        <title>realtime-weather-app</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    </head>
+    <body>
+        <div class="header">
+            <div class="comname">
+                <i class="fa-regular fa-cloud"></i>
+                <h4>cloudcast</h4>
+            </div>
+            <input  id="input" placeholder="Search city..." text="">
+            <button id="search">Search</button>
+        </div>
+
+        <div class="main">
+
+            <div class="climate">
+                <div class="currdata">
+                    <h4>current-card</h4>
+                    <p class="info" id="place">Bengaluru,IN</p>
+                    <div class="degree">
+                        <p><b>26&deg;C</b></p>
+                        <i class="fa-solid fa-sun" ></i>
+                    </div>
+                    <p class="info" id="nature">Partly cloudy</p>
+                    <p class="info" id="date">Fri,4 Dec</p>
+                </div>
+                <div class="currother">
+                    <h4 id="high">highlights-grid</h4>
+                    <div class="row1">
+                        <div class="row" id="humidity">
+                            <div class="details">
+                                <i class="fa-solid fa-droplet" ></i>
+                                <p>Humidity</p>
+                            </div>
+                            <p  class="num" id="humnum">64%</p>
+                        </div>
+
+                        <div class="row" id="wind">
+                            <div class="details">
+                                <i class="fa-solid fa-wind"></i>
+                                <p>Wind</p>
+                            </div>
+                            <p  class="num" id="winnum">3.2 m/s</p>
+                        </div>
+
+                        <div class="row" id="pressure">
+                            <div class="details">
+                                <i class="fa-solid fa-futbol"></i>
+                                <p>Pressure</p>
+                            </div>
+                            <p  class="num" id="prenum">1012 hPa</p>
+                        </div>
+
+                        <div class="row" id="visiblity">
+                            <div class="details">
+                                <i class="fa-solid fa-eye"></i>
+                                <p>Visiblity</p>
+                            </div>
+                            <p  class="num" id="visnum">8 km</p>
+                        </div>
+                    </div>
+                    <div class="row2">
+                        <div class="row" id="feels">
+                            <div class="details">
+                                <i class="fa-solid fa-temperature-high"></i>
+                                <p>Feels like</p>
+                            </div>
+                            <p  class="num" id="feelnum">27&deg;C</p>
+                        </div>
+
+                        <div class="row" id="sunrise">
+                            <div class="details">
+                                <i class="fa-solid fa-mountain-sun"></i>
+                                <p>Sunrise</p>
+                            </div>
+                            <p  class="num" id="risenum">6:20 AM</p>
+                        </div>
+
+                        <div class="row" id="sunset">
+                            <div class="details">
+                               <i class="fa-solid fa-mountain-sun"></i>
+                                <p>Sunset</p>
+                            </div>
+                            <p  class="num" id="setnum">6:05 PM</p>
+                        </div>
+                        <div class="row" id="airquality">
+                            <div class="details">
+                               <i class="fa-solid fa-leaf"></i>
+                                <p>Air quality</p>
+                            </div>
+                            <p  class="num" id="airnum">Good</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="days">
+
+                <div class="card">
+                    <h4>forecast-card</h4>
+                    <div class="day">
+                        <p>Sun</p>
+                        <i class="fa-solid fa-mountain-sun"></i>
+                        <p>27&deg;/20&deg;</p>
+                    </div>
+
+                    <div class="day">
+                        <p>Mon</p>
+                        <i class="fa-solid fa-cloud-bolt"></i>
+                        <p>26&deg;/19&deg;</p>
+                    </div>
+
+                    <div class="day">
+                        <p>Tue</p>
+                         <i class="fa-solid fa-cloud-rain"></i>
+                        <p>25&deg;/17&deg;</p>
+                    </div>
+
+                    <div class="day">
+                        <p>Wed</p>
+                        <i class="fa-solid fa-mountain-sun"></i>
+                        <p>27&deg;/19&deg;</p>
+                    </div>
+
+                    <div class="day">
+                        <p>Thu</p>
+                         <i class="fa-solid fa-cloud-sun-rain"></i>
+                        <p>26&deg;/18&deg;</p>
+                    </div>
+
+                    <div class="day">
+                        <p>Sat</p>
+                         <i class="fa-solid fa-mountain-sun"></i>
+                        <p>27&deg;/19&deg;</p>
+                    </div>
+                </div>
+
+
+                <div class="hourlystrip">
+                    <h4 id="high">hourly-strip</h4>
+                    <div id="roww">
+                        <div class="hour" id="12pm">
+                            <p class="time">12 PM</p>
+                             <i class="fa-regular fa-sun"></i>
+                            <p class="temp"><b>27&deg;</b></p>
+                        </div>
+                        <div class="hour" id="3pm">
+                            <p class="time">3 PM</p>
+                            <i class="fa-regular fa-cloud"></i>
+                            <p class="temp"><b>28&deg;</b></p>
+                        </div>
+                        <div class="hour" id="6pm">
+                            <p class="time">6 PM</p>
+                           <i class="fa-regular fa-cloud "></i>
+                            <p class="temp"><b>25&deg;</b></p>
+                        </div>
+                        <div class="hour" id="9pm">
+                            <p class="time">9 PM</p>
+                            <i class="fa-regular fa-moon"></i>
+                            <p class="temp"><b>22&deg;</b></p>
+                        </div>
+                        <div class="hour" id="12am">
+                            <p class="time">12 AM</p>
+                            <i class="fa-regular fa-moon"></i>
+                            <p class="temp"><b>20&deg;</b></p>
+                        </div>
+                        <div class="hour" id="3am">
+                            <p class="time">3 AM</p>
+                            <i class="fa-regular fa-moon"></i>
+                            <p class="temp"><b>19&deg;</b></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

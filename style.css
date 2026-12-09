@@ -1,0 +1,198 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: #E0F2FE;
+}
+.header{
+    display:flex;
+    margin-top:1.5rem;
+    font-size: 25px;
+    align-items: ceneter;
+    
+}
+.comname{
+    display:flex;
+    justify-content: ceneter;
+    text-align: cenetr;
+    margin-left: 2.80rem;
+    color:#0284C7;
+    
+}
+#input{
+    width:50rem;
+    height:2.25rem;
+    border-radius:1rem ;
+    margin-left: 2rem;
+    font-size: 15px;
+    padding-left: 1rem;
+    border-color: #0284C7;
+
+    color:#0F172A;
+    outline: none;
+}
+#search{
+    width:7.5rem;
+    height:2.25rem;
+    border-radius: 1rem;
+    border:none;
+    cursor: pointer;
+     margin-left: 2rem;
+     font-size: 20px;
+     color:#FFFFFF;
+     background-color:#0284C7;
+}
+.climate{
+    display: flex;
+}
+
+.currdata{
+    width:21rem;
+    height:14rem;
+    background-color:#FFFFFF;
+    margin-left: 4rem;
+    margin-top: 1rem;
+    border-radius: 1.5rem;
+    color:#0F172A;
+    padding:1rem;
+    border:1px solid #0284C7;
+}
+.info{
+    font-size: 1.25rem;
+    margin-top: 1rem;
+}
+.fa-sun {
+    margin-left: 7rem;
+    color:#F59E0B;
+}
+.degree{
+    display:flex;
+    font-size: 3.5rem;
+    margin-top:1.25rem ;
+}
+
+#high{
+    margin-left: 1rem;
+}
+.currother{
+    width:45rem;
+    height:15rem;
+    background-color:#FFFFFF;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    border:1px solid #0284C7;
+}
+.days{
+    display:flex;
+}
+
+.card{
+    width:21rem;
+    height:12rem;
+    background-color: #FFFFFF;
+    margin-left: 4rem;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    border:1px solid #0284C7;
+}
+.hourlystrip{
+    width:45rem;
+    height:9rem;
+    background-color:#FFFFFF;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    border:1px solid #0284C7;
+}
+.row1{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top: 1rem;
+    
+}
+.details{
+    display:flex;
+    font-size: 1rem;
+}
+.num{
+    font-size: 2rem;
+    margin-top: 0.8rem;
+}
+
+
+.row2{
+   display:flex;
+   justify-content: space-evenly;
+    margin-top: 0.5rem;
+}
+
+.row{
+    margin-top: 1rem;
+    width:9rem;
+    height:4rem;
+    background-color: #BAE6FD;
+    border-radius: 1rem;
+    padding: 0.5rem;
+}
+
+#roww{
+    display:flex;
+    justify-content:space-evenly;
+}
+.hour{
+    margin-top: 1.85rem;
+    width:5.5rem;
+    height:5rem;
+    background-color: #BAE6FD;
+    border-radius: 1rem;
+    padding: 0.5rem;
+}
+
+.time{
+    margin-left:1.2rem;
+    font-size: 1rem;
+}
+.temp{
+    margin-left: 1.6rem;
+    font-size: 2rem;
+    margin-top: 0.2rem;
+}
+
+.day{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    color:#0F172A;
+    margin-top: 0.65rem;
+    border-bottom:0.1px solid #999999;
+}
+
+.fa-cloud{
+    margin-left:1.8rem;
+    margin-top:0.5rem;
+    font-size: 1rem;
+}
+.fa-moon{
+    margin-left:1.8rem;
+    margin-top:0.5rem;
+    font-size: 1rem;
+}
+
+.fa-regular{
+    margin-left:1.8rem;
+    margin-top:0.5rem;
+    font-size: 1rem;
+}
+.fa-mountain-sun{
+    color:#F59E0B;
+}
+.fa-leaf{
+    color:green;
+}
+.fa-light{
+    color: orange;
+}
